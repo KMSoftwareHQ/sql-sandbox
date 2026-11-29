@@ -5,6 +5,9 @@ services:
     build: .
     image: sql-sandbox
     container_name: sql-sandbox
+    # Limits (2026-11-29 audit): live values from docker update; ~2x observed use.
+    mem_limit: 1280m
+    pids_limit: 4096
     restart: unless-stopped
     # Publish on loopback only; a reverse proxy in front exposes it publicly.
     # Override the host port with SQL_SANDBOX_PORT.
