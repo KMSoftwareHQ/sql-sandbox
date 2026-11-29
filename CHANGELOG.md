@@ -10,10 +10,10 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Security
 
-- The container now serves from `nginx:1.28-alpine` with its OS packages upgraded at build time,
-  instead of `nginx:1.27-alpine`, whose image is no longer updated. This picks up the fixes for
-  CVE-2026-31789 (openssl 3.3.3 → 3.5.9) and CVE-2026-111497 (brotli 1.1.0 → 1.2.1). Nothing
-  changes for users.
+- The container now serves from `nginx:1.29-alpine` (mainline) with its OS packages upgraded at
+  build time, instead of `nginx:1.27-alpine`, whose image is no longer updated. This picks up the
+  fixes for CVE-2026-31789 (openssl 3.3.3 → 3.5.9), CVE-2026-111497 (brotli 1.1.0 → 1.2.1) and five
+  nginx CVEs still open in stable 1.28.3. Nothing changes for users.
 
 ## [0.5.0] - 2026-10-31
 
